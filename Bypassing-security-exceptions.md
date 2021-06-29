@@ -1,0 +1,47 @@
+
+## Instructions for bypassing security exceptions
+* [Google Chrome](#Google-Chrome)
+* [Safari](#Safari)
+* [Mozilla Firefox](#Mozilla-Firefox)
+
+
+### Google Chrome
+
+If you are using Insights in Chrome, open the gateway url (```https://machine_name.domain_name:port_number/api```) in a new tab. The following images show you the screens you might encounter. Example url: ```https://computer1.esri.com:9999/api```
+
+**Screen 1:**
+
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Chrome/chrome-1.png" alt="Your connection is not private" width="800"> <br/>
+
+**Screen 2:**<br/>
+Click on the **Advanced** button
+
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Chrome/chrome-2.png" alt="Click on advanced" width="800">
+
+Now, type the phrase ```thisisunsafe```. This will bypass the security exception and show you the content of the page. _Note: It won't get typed out anywhere on the screen_
+
+You should see something like this:  ```{"version": "6.4.0"}```. Now, you can use this gateway url in your Insights application to connect to the kernel gateway.
+
+### Safari
+
+If you are using Insights in Safari, open the gateway url (```https://machine_name.domain_name:port_number/api```) in a new tab. The following images show you the screens you might encounter. Example url: ```https://computer1.esri.com:9999/api```
+
+**Screen 1:**
+
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Safari/safari-1.png" alt="This connection is not private" width="800"> <br/>
+
+**Screen 2:**<br/>
+Click on the **Show Details** button and click on **Visit this website** link
+
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Safari/safari-2.png" alt="Click on show details" width="800"><br/>
+
+**Screen 3:**<br/>
+Click on the **Visit Website** button in the confirmation dialog
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Safari/safari-3.png" alt="Click on visit website button" width="800"><br/>
+
+**Screen 4:**<br/>
+Enter the password to proceed<br/>
+<img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Safari/safari-4.png" alt="Enter password" width="800"><br/>
+
+
+You should see something like this:  ```{"version": "6.4.0"}```. Now, you can use this gateway url in your Insights application to connect to the kernel gateway.
