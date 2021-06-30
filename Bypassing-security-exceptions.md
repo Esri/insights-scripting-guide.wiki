@@ -18,7 +18,7 @@ Click on the **Advanced** button<br/>
 
 <img src="https://github.com/Esri/insights-scripting-guide/blob/master/assets/Chrome/chrome-2.png" alt="Click on advanced" width="800"><br/>
 
-Now, type the phrase ```thisisunsafe```. This will bypass the security exception and show you the content of the page. _Note: It won't get typed out anywhere on the screen_
+Now, click somewhere on the page and then blindly type the word ```thisisunsafe```. This will instantly bypass the security exception and show you the content of the page. _Note: It won't get typed out anywhere on the screen_
 
 You should see something like this:  ```{"version": "6.4.0"}```. Now, you can use this gateway url in your Insights application to connect to the kernel gateway.
 
