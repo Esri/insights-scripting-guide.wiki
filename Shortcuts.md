@@ -1,4 +1,3 @@
-### Shortcuts
 
 The console enables keyboard shortcuts to perform routine tasks quickly.
 
