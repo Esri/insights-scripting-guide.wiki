@@ -35,7 +35,7 @@
 
 _Note:_ If you would like to access your data in the scripting environment, create a ```data``` folder within ```gateway``` folder and put your files in it. Then, activate your conda environment after CD'ng into the ```data``` folder and run the appropriate gateway command to start the gateway.
 
-## Instructions for ArcGIS Insights 2021.2 version
+## Instructions for ArcGIS Insights 2021.2 or above versions
 
 1) Install [Anaconda](https://www.anaconda.com/distribution/#download-section)
 2) Create a folder named ```gateway```
