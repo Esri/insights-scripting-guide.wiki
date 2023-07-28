@@ -1,7 +1,7 @@
 
 ## Instructions for ArcGIS Insights 2020.2, 2020.3 or 2021.1 versions
 
-1) Install [Anaconda](https://www.anaconda.com/distribution/#download-section)
+1) Install [Anaconda](https://www.anaconda.com/download)
 2) Create a folder named ```gateway```
 3) Copy ```selfsign.py``` into ```gateway``` folder
 4) Copy the ```insights-base.yml``` file into the ```gateway``` folder.
