@@ -4,7 +4,6 @@ Get Started
 * [[Requirements]]
 * [[Setting up Kernel Gateway]]
   * [[Deploy with Anaconda]]
-  * [[Deploy with Docker]]
   * [[Bypassing security exceptions]]
 
 Connecting to the Kernel
