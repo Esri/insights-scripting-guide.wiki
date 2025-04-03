@@ -1,3 +1,6 @@
+# DEPRECATED  
+This repository is no longer maintained.  
+
 # Welcome to the insights-scripting-guide
 
 This guide offers a reference for creating custom features in ArcGIS Insights using Python and R. It is the definitive guide for Insights scripting topics and a resource for implementing Jupyter's Kernel Gateway.
