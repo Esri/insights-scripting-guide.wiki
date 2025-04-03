@@ -1,5 +1,5 @@
 # DEPRECATED  
-This repository is no longer maintained.  
+This repository is no longer maintained. Read the announcement [here](https://support.esri.com/en-us/knowledge-base/deprecation-arcgis-insights-000034240)
 
 # Welcome to the insights-scripting-guide
 
